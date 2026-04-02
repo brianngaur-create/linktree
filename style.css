@@ -1,0 +1,132 @@
+/* Loader */
+#page-loader {
+    position: fixed;
+    inset: 0;
+    background-color: #EAE7DC;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.5s ease-out, visibility 0.5s;
+}
+
+.retro-loader-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.retro-spinner {
+    position: relative;
+    width: 64px;
+    height: 64px;
+}
+
+.spinner-circle {
+    width: 100%;
+    height: 100%;
+    border: 6px solid #1A1A2E;
+    border-top-color: #E6395A;
+    border-radius: 50%;
+    animation: spin 1s cubic-bezier(0.68, -0.55, 0.265, 1.55) infinite;
+    background: white;
+    position: relative;
+    z-index: 2;
+}
+
+.spinner-shadow {
+    position: absolute;
+    top: 6px;
+    left: 6px;
+    width: 100%;
+    height: 100%;
+    border: 6px solid #1A1A2E;
+    border-radius: 50%;
+    background: #1A1A2E;
+    z-index: 1;
+}
+
+.loading-text {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 800;
+    font-size: 18px;
+    color: #1A1A2E;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: 0.7;
+        transform: scale(0.95);
+    }
+}
+
+body {
+    background-color: #EAE7DC;
+    color: #1F2937;
+    overflow-y: scroll;
+    overflow-x: hidden;
+    position: relative;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Elemen Retro 3D */
+.retro-3d {
+    border: 2px solid #1A1A2E;
+    box-shadow: 6px 6px 0px #1A1A2E;
+    transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 200ms cubic-bezier(0.22, 1, 0.36, 1);
+    position: relative;
+}
+
+/* Hover */
+button.retro-3d:hover,
+a.retro-3d:hover {
+    transform: translateY(-3px);
+    box-shadow: 6px 9px 0px #1A1A2E;
+}
+
+button.retro-3d:active,
+a.retro-3d:active {
+    transform: translateY(2px);
+    box-shadow: 6px 4px 0px #1A1A2E;
+}
+
+.retro-3d:focus-visible {
+    outline: 3px dashed #1A1A2E;
+    outline-offset: 6px;
+}
+
+/* Avatar */
+.retro-avatar {
+    border: 3px solid #1A1A2E;
+    box-shadow: 8px 8px 0px #1A1A2E;
+}
+
+/* Animasi Icon */
+.group:hover .icon-animate {
+    transform: rotate(-10deg) scale(1.1);
+}
+
+.icon-animate {
+    transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1);
+} 

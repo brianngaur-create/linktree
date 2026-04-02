@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LINK TREE</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        retro: {
+                            primary: '#E6395A',
+                            secondary: '#5E60CE',
+                            accent: '#14B8C4',
+                            dark: '#1A1A2E',
+                            text: '#1F2937',
+                            bg: '#EAE7DC'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Space Grotesk"', 'Inter', 'sans-serif'],
+                        body: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="antialiased min-h-screen flex flex-col items-center py-12 px-4">
+
+    <div id="page-loader">
+        <div class="retro-loader-container">
+            <div class="retro-spinner">
+                <div class="spinner-circle"></div>
+                <div class="spinner-shadow"></div>
+            </div>
+            <div class="loading-text">Memuat...</div>
+        </div>
+    </div>
+
+    <main class="w-full max-w-md flex flex-col items-center z-10 relative">
+
+        <header class="flex flex-col items-center text-center gap-4">
+            <img id="profile-avatar" src="" alt="Foto Profil"
+                class="w-[120px] h-[120px] rounded-full retro-avatar object-cover bg-retro-accent">
+            <div class="mt-2">
+                <h1 id="profile-name" class="text-[32px] font-extrabold tracking-wide text-retro-dark"></h1>
+                <p id="profile-bio"
+                    class="text-[15px] font-bold mt-3 px-5 py-1.5 bg-white retro-3d rounded-full inline-block text-retro-text">
+                </p>
+            </div>
+        </header>
+
+        <section id="socials-container" class="w-full flex flex-row justify-center gap-5 mt-8 mb-4">
+            </section>
+
+        <section id="links-container" class="w-full flex flex-col gap-6 mt-4">
+            </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
